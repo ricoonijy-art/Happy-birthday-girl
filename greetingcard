@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="animated-title">Happy Birthday, [Name]!</h1>
+        <div class="message-section">
+            <h2>Personalized Messages</h2>
+            <textarea id="messageInput" placeholder="Write a birthday message here..."></textarea>
+            <button id="addMessage">Add Message</button>
+            <div id="messages"></div>
+        </div>
+        <div class="animation-section">
+            <div class="balloon"></div>
+            <div class="balloon"></div>
+            <div class="balloon"></div>
+        </div>
+        <audio id="birthdayMusic" controls autoplay loop>
+            <source src="birthday-song.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
